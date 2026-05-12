@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Генератор логотипов</title>
+  <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+  <div class="container py-4">
+    <h1 class="text-center mb-4">Генератор логотипов</h1>
+
+    <form method="post" onsubmit="showLoader()">
+      <div class="form-group">
+        <label for="forma">Форма</label>
+        <input type="text" class="form-control" id="forma" name="forma" required>
+      </div>
+
+      <div class="form-group">
+        <label for="style">Стиль</label>
+        <input type="text" class="form-control" id="style" name="style" required>
+      </div>
+
+      <div class="form-group">
+        <label for="description">Описание</label>
+        <textarea class="form-control" id="description" name="description" rows="3" required></textarea>
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-block">Сгенерировать логотип</button>
+    </form>
+
+    <div id="loading" class="text-center my-4" style="display:none;">
+      <div class="spinner-border text-primary" role="status"></div>
+      <div class="mt-2">Генерация…</div>
+    </div>
+
+    {% if image %}
+      <div id="result" class="text-center my-4">
+        <h4>Результат</h4>
+        <img src="{{ image }}" alt="Generated Logo" class="img-fluid" style="max-width: 320px;">
+      </div>
+    {% elif error %}
+      <div id="result" class="text-center my-4">
+        <div class="alert alert-danger">{{ error }}</div>
+      </div>
+    {% endif %}
+  </div>
+
+  <script>
+    function showLoader() {
+      document.getElementById('loading').style.display = 'block';
+      const result = document.getElementById('result');
+      if (result) result.style.display = 'none';
+    }
+  </script>
+</body>
+</html>

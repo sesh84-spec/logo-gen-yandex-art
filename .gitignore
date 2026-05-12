@@ -1,0 +1,29 @@
+# Secrets and local config
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Generated credentials and images (recreate locally)
+generated/iam_token.json
+generated/*.jpeg
+generated/*.jpg
+generated/*.png
+static/generated/*
+!static/generated/.gitkeep
+
+# Optional CLI output
+image.jpeg
