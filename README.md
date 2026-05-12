@@ -89,7 +89,7 @@
 ## 6. Установка и запуск
 
 ```bash
-git clone https://github.com/<ваш-логин>/logo-gen-yandex-art.git
+git clone https://github.com/sesh84-spec/logo-gen-yandex-art.git
 cd logo-gen-yandex-art
 
 python -m venv .venv
@@ -149,10 +149,10 @@ python update_token.py --watch
 
 ## 8. Публикация на GitHub
 
-Репозиторий: **`logo-gen-yandex-art`**.
+Репозиторий: **[logo-gen-yandex-art](https://github.com/sesh84-spec/logo-gen-yandex-art)**.
 
 ```bash
-git remote add origin https://github.com/<ваш-логин>/logo-gen-yandex-art.git
+git remote add origin https://github.com/sesh84-spec/logo-gen-yandex-art.git
 git push -u origin main
 ```
 
